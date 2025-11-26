@@ -1,2 +1,19 @@
 @import "tailwindcss";
 @plugin "daisyui";
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.cp{
+  color: #5CAF90;
+}
+.bcp{
+  background-color: #5CAF90;
+}
+.ts{
+  color: #4B5966;
+  font-size:  14px;
+}
